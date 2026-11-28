@@ -8,7 +8,7 @@ interface NavbarProps {
 function Navbar({ count }: NavbarProps) {
   return (
     <>
-      <header className="flex justify-around font-bold bg-blue-400 m-auto p-5">
+      <header className="flex justify-around font-bold bg-blue-400 m-auto p-5 fixed w-full">
         <p className="text-3xl">Good morning</p>
         <Link to="/checkout" className="relative">
           <img className="w-10" src={cart} alt="shopping cart" />
